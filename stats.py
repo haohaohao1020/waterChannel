@@ -12,7 +12,14 @@ class StatsManager:
             'coins': 100,
             'total_games_played': 0,
             'total_pipes_rotated': 0,
-            'items': {},
+            'items': {
+                'lock': 3,
+                'xray': 3,
+                'shuffle': 3,
+                'repair': 3,
+                'steps': 3,
+                'speed': 3
+            },
             'levels': {},
             'unlocked_levels': 1
         }

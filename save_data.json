@@ -1,8 +1,20 @@
 {
-  "coins": 100,
-  "total_games_played": 9,
-  "total_pipes_rotated": 99,
-  "items": {},
-  "levels": {},
-  "unlocked_levels": 1
+  "coins": 150,
+  "total_games_played": 2,
+  "total_pipes_rotated": 73,
+  "items": {
+    "lock": 4,
+    "xray": 3,
+    "shuffle": 3,
+    "repair": 3,
+    "steps": 3,
+    "speed": 3
+  },
+  "levels": {
+    "1": {
+      "steps": 20,
+      "time": 19.16776943206787
+    }
+  },
+  "unlocked_levels": 2
 }

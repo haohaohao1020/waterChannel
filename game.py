@@ -444,7 +444,13 @@ class WaterPipeGame:
                 return
     
     def _handle_game_click(self, x, y):
-        if self.item_manager.handle_click(x, y, 50, 150):
+        game_state = {
+            'steps_remaining': self.steps_remaining,
+            'speed_boost': self.speed_boost
+        }
+        if self.item_manager.handle_click(x, y, 30, 150, game_state):
+            self.steps_remaining = game_state['steps_remaining']
+            self.speed_boost = game_state['speed_boost']
             return
         
         button_y = SCREEN_HEIGHT - 70
